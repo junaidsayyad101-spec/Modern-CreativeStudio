@@ -1,0 +1,1 @@
+alert("Welcome to MODERN CREATIVE STUDIO...")

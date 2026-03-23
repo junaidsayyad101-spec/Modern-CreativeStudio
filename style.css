@@ -1,0 +1,468 @@
+@import url('https://fonts.googleapis.com/css?family=Poppins:400,500,600,700&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+} 
+nav{
+  display: flex;
+  height: 80px;
+  width: 100%;
+  background: #000000;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 50px 0 100px;
+  flex-wrap: wrap;
+}
+nav .logo{
+  color: orange;
+  font-size: 35px;
+  font-weight: 600;
+  font-family: cursive;
+}
+nav ul{
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+}
+nav ul li{
+  margin: 0 5px;
+}
+nav ul li a{
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  padding: 8px 15px;
+  border-radius: 5px;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+nav ul li a.active,
+nav ul li a:hover{
+  color: orange;
+}
+nav .menu-btn i{
+  color: #f8f8f8;
+  font-size: 22px;
+  cursor: pointer;
+  display: none;
+}
+input[type="checkbox"]{
+  display: none;
+}
+body
+{
+  background-color: #000000;
+  color: #ffffff;
+}
+
+
+.home
+{
+  justify-content: center;
+  text-align: center;
+  margin-top: 60px;
+  padding: 90px;
+}
+.home h1
+{
+  font-size: 70px;
+  color: rgb(240, 220, 184);
+}
+.home h3 
+{
+  display: flex;
+  font-size: 30px;
+  justify-content: center;
+  color: rgb(85, 84, 84);
+  margin-top: 30px;
+}
+
+.home h3 span::before 
+{
+  content:"Packaging Design";
+  animation: animate infinite 3s;
+  padding-left: 10px;
+  color: rgb(224, 170, 21);
+  text-decoration: underline;
+}
+
+@keyframes animate
+{
+
+  30% 
+  {
+    content: "Social Media Design";
+  }
+
+  50% 
+  {
+    content: "Logo & Branding";
+  }
+
+  75%
+  {
+    content: "Flyer / Mailer Design";
+  }
+}
+
+.home p
+{
+  margin-top: 30px;
+  font-size: 20px;
+  color: #949393;
+}
+.btnhome
+{
+  display: flex;
+  margin-top: 30px;
+  text-align: center;
+  justify-content: center;
+}
+.btnhome h2
+{
+  margin-left: 35px;
+  margin-top: 30px;
+}
+.btnhome h2 a 
+{
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  border: 2px solid;
+  padding: 15px;
+  background-color: #c7c7c7;
+  border-radius: 15px;
+}
+.btnhome h2 a:hover
+{
+  color: orange;
+  transition: 0.5s ease;
+}
+        
+.rating
+  {
+  text-align: center;
+  justify-content: center;
+  margin-top: 0px;
+  display: flex;
+}
+.rating .c1
+{
+  font-size: 30px;
+  color: #f07ef0;
+  margin-left: 50px;
+}
+
+.about
+{
+  display: flex;
+  margin-top: 20px;
+  text-align: center;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+.main
+{
+  text-align: center;
+  margin-top: 150px;
+  
+}
+.main h2 
+{
+  color: #fcefb4;
+  font-size: 50px;
+  margin-top: 40px;
+}
+.main p
+{
+  margin-top: 30px;
+  font-size: 20px;
+  color: #afafaf;
+  margin-bottom: 10px;
+  margin-right: 40px;
+}
+.about .mainimg
+{
+  margin-top: 100px;
+}
+
+.skill
+{
+  margin-top: 100px;
+  margin-bottom: 40px;
+}
+.skill h2 
+{
+  text-align: center;
+    color: #fcefb4;
+  font-size: 70px;
+  margin-bottom: 20px;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    padding: 1rem;
+    text-align: center;
+  }
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 300px;
+    border: 1px solid #ffffff;
+    border-radius: 8px;
+    padding: 1rem;
+    background-color: #aaaaaa;
+    margin-left: 40px;
+  }
+  .card-container .card-description 
+  {
+    color: #000000;
+  }
+  .card-image {
+    width: 100%;
+    border-radius: 8px;
+  }
+  .card-header h2 {
+    font-size: 1.5rem;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+  }
+  .card-footer {
+    display: flex;
+    justify-content: space-between;
+  }
+
+
+  .review
+  {
+    text-align: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    padding: 30px;
+    display: flex;
+  }
+
+  .review .con h3 
+  {
+    font-size: 30px;
+    margin-bottom: 10px;
+  }
+  .reviewh2 
+  {
+    font-size: 70px;
+    color: #fcefb4;
+    text-align: center;
+    justify-content: center;
+  }
+  .review .con 
+  {
+    border: 1px solid #ffffff;
+    padding: 20px;
+    background-color: #000000;
+    color: #ffffff; 
+    margin-left: 2%;
+  }
+  .review .link
+  {
+    color: rgb(97, 162, 247);
+  }
+  .review .checked {
+    color: orange;
+  }
+
+  .con h3 
+  {
+    margin-bottom: 10px;
+  }
+  .con h4 
+  {
+    margin-bottom: 10px;
+  }
+
+
+
+  .links 
+  {
+    text-align: center;
+    justify-content: center;
+    margin-top: 30px;
+    margin-bottom: 25px;
+  }
+  .links img 
+  {
+    height: 100px;
+  }
+
+  footer h5 
+{
+  text-align: center;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+@media (max-width: 1000px){
+  nav{
+    padding: 0 40px 0 50px;
+  }
+}
+@media (max-width: 920px) {
+  nav .menu-btn i{
+    display: block;
+  }
+  nav .logo
+  {
+    font-size: 18px;
+  }
+  #click:checked ~ .menu-btn i:before{
+    content: "\f00d";
+  }
+  nav ul{
+    position: fixed;
+    top: 80px;
+    left: -100%;
+    background: #000000;
+    height: 100vh;
+    width: 100%;
+    text-align: center;
+    display: block;
+    transition: all 0.3s ease;
+  }
+  #click:checked ~ ul{
+    left: 0;
+  }
+  nav ul li{
+    width: 100%;
+    margin: 40px 0;
+  }
+  nav ul li a{
+    width: 100%;
+    margin-left: -100%;
+    display: block;
+    font-size: 20px;
+    transition: 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+  #click:checked ~ ul li a{
+    margin-left: 0px;
+  }
+  nav ul li a.active,
+  nav ul li a:hover{
+    background: none;
+    color: orange;
+  }
+
+  .home
+  {
+    margin-top: 55px;
+    padding: 0;
+  }
+  .home h1 
+  {
+    font-size: 35px;
+  }
+  .home h3 
+  {
+    font-size: 20px;
+  }
+  .home p 
+  {
+    font-size: 15px;
+    padding: 10px;
+  }
+  .btnhome 
+  {
+    margin-top: 5%;
+  }
+  .btnhome h2 a 
+  {
+    font-size: 15px;
+  }
+  .btnhome h2 
+  {
+    margin-left: 15px;
+  }
+  .rating
+  {
+    margin-top: 50px;
+  }
+  .rating .c1
+  {
+    margin-left: 20px;
+    font-size: 15px;
+    font-size: 12px;
+  }
+  .main h2 
+  {
+    font-size: 30px;
+  }
+  .main p 
+  {
+    font-size: 15px;
+    padding: 10px;
+  }
+  .card{
+    margin-left: 0;
+    margin-bottom: 20px;
+  }
+  .middle h2 
+  {
+    font-size: 30px;
+  }
+  .about
+  {
+    display: block;
+    padding: 10px;
+  }
+  .about .mainimg
+  {
+    height: 250px;
+    width: 330px;
+    margin-top: 0px;
+  }
+  .main
+  {
+    margin-top: 3px;
+    padding: 10px;
+  }
+  .main p 
+  {
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+  .skill 
+  {
+    margin-top: 50px;
+  }
+  .skill h2 
+  {
+    font-size: 30px;
+  }
+  .review 
+  {
+    display: block;
+  }
+  .review .con 
+  {
+    margin-bottom: 20px;
+  }
+  .reviewh2 
+  {
+    font-size: 30px;
+  }
+  .social-media
+  {
+    font-size: 20px;
+  }
+  .links img 
+  {
+    height: 100px;
+  }
+}
